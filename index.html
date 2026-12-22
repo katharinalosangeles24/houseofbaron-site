@@ -28,12 +28,8 @@ a{color:#0A0A0A;text-decoration:none}a:hover{color:#6B6B6B}
  #top header{padding:18px 20px !important}
  #top h1{font-size:44px !important;line-height:1 !important}
  #top video{object-position:center !important}
- #work article>img,#work figure>video,#work figure>div,#work [style*="span 8"]>video,#work video[style*="span 8"]{margin-left:-20px !important;width:calc(100% + 40px) !important;max-width:none !important}
- #work article>img,#work figure>video,#work [style*="span 8"]>video,#work figure>.hob-slides{aspect-ratio:4 / 5 !important;height:auto !important}
- #work figure>div:not(.hob-slides){aspect-ratio:4 / 5 !important}
- #work figure>div:has(img[src*="picsart"]){aspect-ratio:auto !important;padding:0 !important;margin-left:0 !important;width:100% !important}
- #work figure>div:has(img[src*="picsart"]) img{width:100% !important;height:auto !important;max-height:none !important}
- #work figure>.hob-slides,#work figure>video[src*="mercedes"]{aspect-ratio:16 / 9 !important}
+ #work article>img,#work figure>video,#work figure>img,#work figure>div{margin-left:-20px !important;width:calc(100% + 40px) !important;max-width:none !important}
+ #work article>img,#work figure>video,#work figure>img,#work figure>div{aspect-ratio:4 / 3 !important;height:auto !important}
  #work article h3{font-size:30px !important}
  #work h3{font-size:24px !important;margin-top:16px !important}
  #work [style*="gap: 64px 16px"]{gap:56px 16px !important;margin-top:56px !important}
@@ -77,22 +73,22 @@ html,body{overflow-x:hidden}</style>
 </article>
 <div style="margin-top: 64px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 64px 16px">
 <figure style="grid-column: span 6; margin: 0">
-<video src="media/conde-nast.mp4" poster="media/conde-nast.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Condé Nast film, silent loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; display: block"></video>
+<video src="media/conde-nast.mp4" poster="media/conde-nast.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Condé Nast film, silent loop" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; display: block"></video>
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Condé Nast</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">Editorial video and photography for Vogue, Glamour and Vogue Business</p>
 </figure>
 <figure style="grid-column: span 6; margin: 0">
-<video src="media/mercedes.mp4" poster="media/mercedes.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Mercedes-Benz, The Avant/Garde Diaries, silent loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; display: block"></video>
+<video src="media/mercedes.mp4" poster="media/mercedes.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Mercedes-Benz, The Avant/Garde Diaries, silent loop" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; display: block"></video>
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Mercedes-Benz</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">The Avant/Garde Diaries, She's Mercedes and MB! Magazine. Best Documentary, A Shaded View on Fashion Film.</p>
 </figure>
 <figure style="grid-column: span 6; margin: 0">
-<div class="hob-slides" style="position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #0A0A0A"><img src="media/swarovski-1.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 0s"><img src="media/swarovski-6.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 4s"><img src="media/swarovski-3.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 8s"><img src="media/swarovski-4.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 12s"><img src="media/swarovski-7.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 16s"><img src="media/swarovski-5.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 20s"></div>
+<div class="hob-slides" style="position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: #0A0A0A"><img src="media/swarovski-1.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 0s"><img src="media/swarovski-6.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 4s"><img src="media/swarovski-3.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 8s"><img src="media/swarovski-4.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 12s"><img src="media/swarovski-7.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 16s"><img src="media/swarovski-5.jpg" alt="Swarovski Magazine editorial" class="hob-slide" style="animation-delay: 20s"></div>
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.01em">Swarovski</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">A 15-year partnership</p>
 </figure>
 <figure style="grid-column: span 6; margin: 0">
-<div style="width: 100%; aspect-ratio: 16 / 9; background: #000; display: flex; align-items: center; justify-content: center"><img src="media/berlin-i-love-you.jpg" alt="Berlin, I Love You poster" style="height: 100%; width: auto; display: block"></div>
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #000; display: flex; align-items: center; justify-content: center"><img src="media/berlin-i-love-you.jpg" alt="Berlin, I Love You poster" style="height: 100%; width: auto; display: block"></div>
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Berlin, I Love You</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">Feature film production</p>
 </figure>
@@ -107,12 +103,12 @@ html,body{overflow-x:hidden}</style>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">Storytelling, social strategy and creator partnerships</p>
 </figure>
 <figure style="grid-column: span 6; margin: 0">
-<video src="media/julisis.mp4" poster="media/julisis.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Julisis campaign, silent loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block"></video>
+<video src="media/julisis.mp4" poster="media/julisis.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Julisis campaign, silent loop" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block"></video>
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Julisis</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">Communications, creative and brand building on retainer</p>
 </figure>
 <figure style="grid-column: span 6; margin: 0">
-<img src="media/bash.jpg" alt="ba&amp;sh Malibu store opening" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+<img src="media/bash.jpg" alt="ba&amp;sh Malibu store opening" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
 <h3 style="margin: 14px 0 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">ba&amp;sh</h3>
 <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: #2E2E2E">Malibu store opening, events and community</p>
 </figure>
